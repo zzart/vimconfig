@@ -1,0 +1,39 @@
+[submodule "plugins/ale"]
+	path = plugins/ale
+	url = git@github.com:dense-analysis/ale.git
+[submodule "plugins/ctrlp.vim"]
+	path = plugins/ctrlp.vim
+	url = https://github.com/kien/ctrlp.vim.git
+[submodule "plugins/delimitMate"]
+	path = plugins/delimitMate
+	url = https://github.com/Raimondi/delimitMate.git
+[submodule "plugins/rainbow"]
+	path = plugins/rainbow
+	url = https://github.com/luochen1990/rainbow.git
+[submodule "plugins/vim-airline"]
+	path = plugins/vim-airline
+	url = https://github.com/bling/vim-airline.git
+[submodule "plugins/vim-autotag"]
+	path = plugins/vim-autotag
+	url = https://github.com/craigemery/vim-autotag.git
+[submodule "plugins/vim-characterize"]
+	path = plugins/vim-characterize
+	url = https://github.com/tpope/vim-characterize.git
+[submodule "plugins/vim-elixir"]
+	path = plugins/vim-elixir
+	url = https://github.com/elixir-lang/vim-elixir.git
+[submodule "plugins/vim-markdown"]
+	path = plugins/vim-markdown
+	url = https://github.com/plasticboy/vim-markdown.git
+[submodule "plugins/vim-repeat"]
+	path = plugins/vim-repeat
+	url = https://github.com/tpope/vim-repeat.git
+[submodule "plugins/vim-surround"]
+	path = plugins/vim-surround
+	url = https://github.com/tpope/vim-surround.git
+[submodule "plugins/vimtex"]
+	path = plugins/vimtex
+	url = git@github.com:lervag/vimtex.git
+[submodule "plugins/vimwiki"]
+	path = plugins/vimwiki
+	url = https://github.com/vimwiki/vimwiki.git

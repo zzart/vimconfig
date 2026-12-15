@@ -1,0 +1,12 @@
+" needs to be below arrows
+noremap ;j<space>           <Esc>:w<CR><Esc>
+inoremap ;j<space>           <Esc>:w<CR><Esc>
+" Maps for jj to act as Esc
+ino kj <esc>
+ino kj <esc>
+cno jj <c-c>
+cno jj <c-c>
+map <c-j> <c-w>j
+map <c-k> <c-w>k
+map <c-l> <c-w>l
+map <c-h> <c-w>h
